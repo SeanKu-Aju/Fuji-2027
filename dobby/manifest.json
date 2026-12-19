@@ -1,0 +1,19 @@
+{
+  "name": "哆比記帳王",
+  "short_name": "哆比記帳王",
+  "description": "2027 春節富士山與名古屋家庭共享記帳與退稅評估",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFF7ED",
+  "theme_color": "#C2410C",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "dobby-icon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
